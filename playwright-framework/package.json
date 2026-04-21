@@ -1,0 +1,27 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "description": "A Playwright testing framework for automated testing.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "playwright test",
+    "build": "tsc",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "eslint": "^7.0.0",
+    "@types/jest": "^26.0.0",
+    "jest": "^26.0.0"
+  }
+}
